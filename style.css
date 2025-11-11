@@ -1,0 +1,39 @@
+#carouselExample {
+  width: 80%;        /* makes it 80% of the page width */
+  max-width: 900px;  /* prevents it from getting too large */
+  margin: 40px auto; /* centers it horizontally */
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid black;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+div.relative {
+  position: relative;
+  left: 30px;
+  border: 3px solid #73AD21;
+}
+div.relative {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  border: 3px solid green;
+}
+
+div.absolute {
+  position: absolute;
+  top: 80px;
+  right: 0;
+  width: 200px;
+  height: 100px;
+  border: 3px solid red;
+}
+/* Make the carousel appear above the fixed-bottom cards */
+#carouselExample {
+  position: relative;
+  z-index: 10;
+}
+
+/* Optionally make the card group appear behind */
+.card-group.fixed-bottom {
+  z-index: 1;
+}
